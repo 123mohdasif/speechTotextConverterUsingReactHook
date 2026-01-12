@@ -1,0 +1,12 @@
+.home-page {
+  text-align: center; /* centers inline elements including img */
+  padding: 20px;
+}
+
+.centered-image {
+  display: block;
+  margin: 20px auto 0 auto;
+  max-width: 450px; /* increased size */
+  height: auto;
+  border-radius: 8px;
+}

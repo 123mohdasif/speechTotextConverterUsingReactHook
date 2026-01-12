@@ -1,0 +1,154 @@
+@import url("https://fonts.googleapis.com/css2?family=Work+Sans&family=Merriweather:wght@700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Work Sans", sans-serif;
+}
+
+html {
+  color: rgb(220, 220, 220);
+}
+
+body {
+  background: 
+    linear-gradient(135deg, #0d1117, #1a1f2b),
+    url('Home.jpg') no-repeat center center fixed;
+  background-size: cover;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.home-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #0d1117, #1a1f2b);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.container {
+  align-self: center;
+  padding: 30px;
+  text-align: center;
+  color: white;
+}
+
+h2 {
+  color: #e6edf3;
+  font-size: 48px;
+  font-family: "Merriweather", serif;
+}
+
+p {
+  max-width: 50rem;
+  margin: 24px auto 60px auto;
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  color: #c9d1d9;
+}
+
+.main-content {
+  max-width: 50rem;
+  width: 100%;
+  min-height: 400px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 30px 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 40px;
+  animation: fadeIn 1.2s ease-in-out;
+}
+
+.para {
+  font-style: italic;
+  font-family: cursive;
+  font-weight: 500;
+  color: #aab4c3;
+}
+
+.transcript-text {
+  font-size: 18px;
+  line-height: 1.6;
+  letter-spacing: 1px;
+  word-spacing: 2px;
+  text-align: left;
+  word-break: break-word;
+  overflow-wrap: break-word;
+  min-height: 200px;
+  color: #e6edf3;
+}
+
+.btn-style {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+button {
+  flex: 1;
+  min-width: 150px;
+  padding: 16px 24px;
+  font-size: 18px;
+  background: linear-gradient(135deg, #6e40c9, #482880);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+button:hover,
+button:focus {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(110, 64, 201, 0.6);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+  h2 {
+    font-size: 32px;
+  }
+
+  p {
+    font-size: 16px;
+    margin: 16px auto 40px auto;
+  }
+
+  .main-content {
+    padding: 20px;
+  }
+
+  .transcript-text {
+    font-size: 16px;
+  }
+
+  button {
+    font-size: 16px;
+    padding: 12px 20px;
+  }
+}
